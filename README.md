@@ -4,6 +4,10 @@ The **spec leg** of the `openorders` project: requirements, decisions and
 acceptance criteria. The implementation lives in
 [`opensoft/openOrders-code`](https://github.com/opensoft/openOrders-code).
 
+openOrders manages **standing orders for clinics**. Start with the [overview](requirements/overview.md),
+then the [order record](requirements/order-record.md), the [approval rules](requirements/approval.md) and
+the clickable [mockup](mockup/index.html). All of them are drafts.
+
 **Clone the assembly root, not this repository.** This leg is mounted as a
 submodule at `spec/` inside
 [`opensoft/openOrders`](https://github.com/opensoft/openOrders), which
